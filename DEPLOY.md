@@ -23,16 +23,15 @@ They are not committed: they are downloaded into [native/](native/README.md),
 one folder per platform, from the GitHub release of
 [orbisgis/h2gis](https://github.com/orbisgis/h2gis/releases) named in
 `native/H2GIS_RELEASE` (committed), as for the GDAL driver h2gis-gdal:
-`graalvm-snapshot` (the build of master) for now, a version tag of H2GIS once
-it publishes its libraries in its releases (a version tag gives the same
-libraries to every build). The "CI GraalVM" workflow of H2GIS publishes them
+a version tag of H2GIS (e.g. `v2.2.7`: the same libraries for every build), or
+`graalvm-snapshot` (the build of master) to test the next version. The "CI GraalVM" workflow of H2GIS publishes them
 (module `h2gis-graalvm`, Mandrel). They must implement the C API version 2 or
 later (`h2gis_version()`).
 
 ```bash
 python tools/update_native.py --download                      # the three platforms
 python tools/update_native.py --download --current-platform   # this platform only
-python tools/update_native.py --download v2.2.6               # another release
+python tools/update_native.py --download graalvm-snapshot     # another release
 ```
 
 The script checks each library against the `SHA256SUMS` of the release,

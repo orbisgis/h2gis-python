@@ -215,7 +215,7 @@ class Connection:
     @property
     def native_versions(self) -> dict:
         """Versions built into the native library: ``{"cApi": 4, "h2gis":
-        "2.2.6", "h2": "2.5.252", "jts": "1.20.0"}`` (see
+        "2.2.7", "h2": "2.6.260", "jts": "1.20.0"}`` (see
         :func:`h2gis.native_versions`)."""
         return self._lib.versions()
 

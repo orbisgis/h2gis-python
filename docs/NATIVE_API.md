@@ -24,12 +24,13 @@ with h2gis.connect("mem:") as conn:
 The library embeds one version of H2, which does not read the database files
 of some other versions of H2. For example a database written by H2 2.4.240 is reported as
 corrupted by H2 2.5.252 (error 90030), both versions writing the same file
-format number. `h2gis.native_versions()` tells the versions built into the
+format number. H2 2.6.260 (H2GIS 2.2.7) reads the databases of H2 2.5.252
+(H2GIS 2.2.6). `h2gis.native_versions()` tells the versions built into the
 library, without opening a database:
 
 ```python
 >>> h2gis.native_versions()
-{'cApi': 4, 'h2gis': '2.2.6', 'h2': '2.5.252', 'jts': '1.20.0'}
+{'cApi': 4, 'h2gis': '2.2.7', 'h2': '2.6.260', 'jts': '1.20.0'}
 ```
 
 It uses `h2gis_get_versions()` (C API 4), or asks H2 with an older library

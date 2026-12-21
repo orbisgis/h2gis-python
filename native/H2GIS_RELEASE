@@ -1,5 +1,5 @@
-# Release of orbisgis/H2GIS whose native libraries h2gis-python uses, as
-# h2gis-gdal does: graalvm-snapshot (the build of master) for now, a version
-# tag (e.g. v2.2.6) once H2GIS publishes its libraries in its releases.
+# Release of orbisgis/H2GIS whose native libraries h2gis-python uses: a version
+# tag of H2GIS (its release has the libraries of the three platforms), or
+# graalvm-snapshot (the build of master) to test the next version.
 # python tools/update_native.py --download takes them from it.
-graalvm-snapshot
+v2.2.7

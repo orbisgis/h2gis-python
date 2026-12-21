@@ -40,10 +40,11 @@ on:
           - native/H2GIS_RELEASE
           - latest
           - graalvm-snapshot
+          - v2.2.7
           - v2.2.6
         default: native/H2GIS_RELEASE
       h2gis_other:
-        description: "Another H2GIS version (e.g. v2.2.7), used instead of the list above if given"
+        description: "Another H2GIS version (e.g. v2.2.8), used instead of the list above if given"
         type: string
         default: ""
 

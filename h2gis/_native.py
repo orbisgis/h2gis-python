@@ -255,8 +255,8 @@ class NativeLib:
     # -- versions ---------------------------------------------------------------
 
     def versions(self) -> Dict[str, object]:
-        """Versions built into the library: ``{"cApi": 4, "h2gis": "2.2.6",
-        "h2": "2.5.252", "jts": "1.20.0"}``, read once. From
+        """Versions built into the library: ``{"cApi": 4, "h2gis": "2.2.7",
+        "h2": "2.6.260", "jts": "1.20.0"}``, read once. From
         ``h2gis_get_versions()`` (C API 4), else from H2 itself on an
         in-memory database (no ``"jts"`` then)."""
         if self._versions is None:
@@ -425,7 +425,7 @@ _LIBS_LOCK = threading.Lock()
 
 def native_versions(lib_path: Optional[str] = None) -> Dict[str, object]:
     """Versions built into the native library, without opening a database:
-    ``{"cApi": 4, "h2gis": "2.2.6", "h2": "2.5.252", "jts": "1.20.0"}``. H2 does
+    ``{"cApi": 4, "h2gis": "2.2.7", "h2": "2.6.260", "jts": "1.20.0"}``. H2 does
     not read the database files of some other versions of H2."""
     return get_lib(lib_path).versions()
 

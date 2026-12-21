@@ -3,7 +3,7 @@ Update the native libraries of native/ from a build of the H2GIS module
 h2gis-graalvm.
 
     python tools/update_native.py --download          # release of native/H2GIS_RELEASE
-    python tools/update_native.py --download v2.2.6   # another release
+    python tools/update_native.py --download graalvm-snapshot   # another release
     python tools/update_native.py --download --current-platform   # this platform only
     python tools/update_native.py h2gis-graalvm-all-platforms.zip
     python tools/update_native.py path/to/h2gis.so [path/to/h2gis.dll ...]

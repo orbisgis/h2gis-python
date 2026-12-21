@@ -8,9 +8,9 @@ Each wheel ships the library of its platform; from a clone of this
 repository, `h2gis.connect()` and the tests find them here.
 
 The libraries are not committed: download them once after cloning, from the
-release of H2GIS named in [`H2GIS_RELEASE`](H2GIS_RELEASE): `graalvm-snapshot`
-(the build of master, as for the GDAL driver h2gis-gdal) for now, a version tag
-such as `v2.2.6` once H2GIS publishes its libraries in its releases:
+release of H2GIS named in [`H2GIS_RELEASE`](H2GIS_RELEASE): a version tag such
+as `v2.2.7`, or `graalvm-snapshot` (the build of master) to test the next
+version of H2GIS:
 
 ```bash
 python tools/update_native.py --download                      # the three platforms
@@ -33,7 +33,7 @@ size (under the 100 MB limit of a PyPI file), then writes the local
 1. Set the release of H2GIS in `H2GIS_RELEASE`. A version tag gives the same
    libraries to every build of a version of h2gis-python; `graalvm-snapshot`
    changes with each build of master. Another release can be tested with
-   `python tools/update_native.py --download v2.2.6`.
+   `python tools/update_native.py --download graalvm-snapshot`.
 2. `python tools/update_native.py --download` and run the tests.
 3. Commit `H2GIS_RELEASE`.
 
